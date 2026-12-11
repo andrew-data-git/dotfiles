@@ -34,6 +34,9 @@ This repo contains the dotfiles I regularly use in development, with support via
 * Starship - CLI styling
     - Here is where I style my terminal
     - Again, minimalism is the focus
+* Fastfetch - Info
+    - It looks cool
+    - The data is sometimes useful
 
 ### Else...
 * Tmux - Terminal multiplexer
@@ -42,4 +45,7 @@ This repo contains the dotfiles I regularly use in development, with support via
     - Hence C-Left resizes the pane in a controlled manner
     - Split with | and -
     - And the main change is my setting prefix to Ctrl-Space
-
+* Lazygit
+    - Better git experience
+* Keyd
+    - For remapping key bindings

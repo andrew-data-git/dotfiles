@@ -12,6 +12,8 @@ view/
 
 # OS junk
 .DS_Store
+keyd/
 
 # my bin
 trash/
+
