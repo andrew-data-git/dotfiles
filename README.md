@@ -47,5 +47,11 @@ This repo contains the dotfiles I regularly use in development, with support via
     - And the main change is my setting prefix to Ctrl-Space
 * Lazygit
     - Better git experience
-* Keyd
-    - For remapping key bindings
+
+
+### Future TODO
+1. Git – global config, aliases, diff settings and ignore rules.
+2. fzf – fuzzy search throughout your terminal workflow.
+3. zoxide – dramatically improves directory navigation.
+4. Yazi – excellent terminal file manager.
+5. mise – consistent development environments across personal and work machines.
