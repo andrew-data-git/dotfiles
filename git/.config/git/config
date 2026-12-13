@@ -1,0 +1,46 @@
+[user]
+    name = Your Name
+    email = you@example.com
+
+[init]
+    defaultBranch = main
+
+[pull]
+    rebase = true
+
+[push]
+    autoSetupRemote = true
+    default = current
+
+[fetch]
+    prune = true
+
+[diff]
+    algorithm = histogram
+    colorMoved = default
+
+[merge]
+    conflictStyle = zdiff3
+
+[core]
+    editor = vim
+    excludesfile = ~/.config/git/ignore
+    pager = less -FRX
+
+[color]
+    ui = auto
+
+[alias]
+    s = status -sb
+    co = checkout
+    sw = switch
+    br = branch
+    ci = commit
+    amend = commit --amend
+    lg = log --graph --oneline --decorate --all
+    last = log -1 HEAD --stat
+    unstage = restore --staged
+    undo = reset --soft HEAD~1
+    df = diff
+    dc = diff --cached
+    wip = "!git add -A && git commit -m 'WIP'"
