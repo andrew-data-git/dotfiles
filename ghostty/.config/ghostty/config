@@ -3,6 +3,11 @@
 # Andrew's config for Ghostty #
 ###############################
 
+# binding
+keybind = ctrl+t=new_tab
+keybind = super+t=new_tab
+
+
 # visuals
 theme = Mirage
 background-opacity = 0.9
